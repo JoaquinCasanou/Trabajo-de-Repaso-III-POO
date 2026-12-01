@@ -9,11 +9,5 @@ public class Main {
         System.out.println("Prueba con montos inválidos");
         tarjeta.procesarPago(0);
         billetera.procesarPago(-250);
-
-        Cliente cliente = new Cliente("Carlos López", 5000);
-        Efectivo efectivo = new Efectivo(cliente);
-
-        efectivo.procesarPago(3000);
-        efectivo.procesarPago(3000);
     }
 }
